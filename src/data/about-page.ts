@@ -1,4 +1,4 @@
-// Fictional data for demo purposes only. Haven, its founders, agents, dates,
+// Fictional data for demo purposes only. EstatePoint, its founders, agents, dates,
 // and numbers are all made up.
 
 export type ValueIcon = "honesty" | "local" | "calm" | "after";
@@ -18,9 +18,9 @@ export type AboutStat = {
 // Alt text describes the placeholder.
 export const aboutPage = {
   meta: {
-    title: "About Haven | Local real estate on Florida's Gulf Coast",
+    title: "About EstatePoint | Local real estate on Florida's Gulf Coast",
     description:
-      "Haven is a small team of local agents on Florida's Gulf Coast. Since 2011, we've helped more than 1,200 families buy, sell, and rent with honest advice and no pressure.",
+      "EstatePoint is a small team of local agents on Florida's Gulf Coast. Since 2011, we've helped more than 1,200 families buy, sell, and rent with honest advice and no pressure.",
   },
 
   hero: {
@@ -35,9 +35,9 @@ export const aboutPage = {
     label: "Our story",
     heading: "Started on one street in St. Petersburg",
     paragraphs: [
-      "Haven began in 2011 when two neighbors, Claire Bennett and Omar Hassan, noticed how stressful buying a home had become. Too much pressure, too little honesty, and too many surprises after closing.",
+      "EstatePoint began in 2011 when two neighbors, Claire Bennett and Omar Hassan, noticed how stressful buying a home had become. Too much pressure, too little honesty, and too many surprises after closing.",
       "They opened a small office with one simple promise: tell people the truth about every home, every street, and every cost, even when it means losing a sale.",
-      "Today, Haven has 18 agents across five Gulf Coast cities, but that promise hasn't changed.",
+      "Today, EstatePoint has 18 agents across five Gulf Coast cities, but that promise hasn't changed.",
     ],
     image: "/images/hero-mobile.jpg",
     imageAlt:
@@ -49,7 +49,7 @@ export const aboutPage = {
   },
 
   stats: {
-    label: "Haven in numbers",
+    label: "EstatePoint in numbers",
     items: [
       { value: 1200, suffix: "+", label: "Homes sold and rented" },
       { value: 15, suffix: "", label: "Years on the Gulf Coast" },
@@ -153,7 +153,7 @@ export const aboutPage = {
     label: "Our journey",
     heading: "From two agents to five cities",
     items: [
-      { year: 2011, text: "Haven opens in St. Petersburg with 2 agents" },
+      { year: 2011, text: "EstatePoint opens in St. Petersburg with 2 agents" },
       { year: 2014, text: "First 100 homes sold" },
       { year: 2017, text: "Opens offices in Clearwater and Tampa" },
       { year: 2020, text: "Launches virtual tours for out-of-state buyers" },
