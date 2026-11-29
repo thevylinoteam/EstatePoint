@@ -1,4 +1,8 @@
-# Haven
+# EstatePoint
+
+> Personal, non-commercial open-source showcase curated by Archana Yadav. Adapted from [Haven](https://github.com/jknithin36/haven), whose original MIT license and copyright are retained. This is a fictional real-estate experience; no listings, messages, bookings or transactions are real. Use fictional data only.
+
+## Original project documentation
 
 **An open-source real-estate website and admin dashboard template.** It's built with React, TypeScript, Vite, and Tailwind CSS.
 

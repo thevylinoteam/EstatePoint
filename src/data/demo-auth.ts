@@ -1,8 +1,8 @@
 // Fictional data for demo purposes only. This is a demo login with no
 // backend: anyone who reads the code can see these details.
 
-export const DEMO_EMAIL = "nithinkumarjk1@gmail.com";
-export const DEMO_PASSWORD = "12345678";
+export const DEMO_EMAIL = "demo@estatepoint.example";
+export const DEMO_PASSWORD = "EstatePointDemo2026";
 
 export type AdminUser = {
   name: string;
@@ -12,7 +12,7 @@ export type AdminUser = {
 };
 
 export const DEMO_USER: AdminUser = {
-  name: "Nithin",
+  name: "Demo Administrator",
   role: "Admin",
   email: DEMO_EMAIL,
 };

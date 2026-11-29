@@ -158,7 +158,7 @@ export const propertyDetailPage = {
     optional: "Optional",
     messagePlaceholder: "Any questions about this home?",
     submit: "Request a tour",
-    note: "No pressure, no fees to tour.",
+    note: "Demo only. Use fictional details.",
     errors: {
       date: "Choose a date",
       time: "Choose a time",
@@ -167,12 +167,12 @@ export const propertyDetailPage = {
       phone: "Enter a valid phone number",
       message: "Keep your message under 500 characters",
     },
-    successTitle: "Tour requested!",
+    successTitle: "Demo tour recorded!",
     success: (agent: string, date: string, time: string) =>
-      `${agent} will confirm your ${date} at ${time} tour within a few hours.`,
+      `Demo tour with ${agent} recorded for ${date} at ${time}. No real booking was made.`,
     addToCalendar: "Add to calendar",
     calendarTitle: (home: string) => `Home tour: ${home}`,
-    calendarDescription: (agent: string) => `Tour with ${agent} from Haven.`,
+    calendarDescription: (agent: string) => `Tour with ${agent} from EstatePoint.`,
   },
   mobileCta: "Schedule a tour",
   notFound: {
@@ -257,12 +257,12 @@ export const neighborhoodDetailPage = {
   },
   alerts: {
     title: "No homes listed here right now",
-    text: "Get an email when a new home comes up in this area.",
+    text: "Try the alert form with fictional information.",
     label: "Email address",
     placeholder: "Enter your email",
     button: "Get alerts for new homes",
     error: "Enter a valid email address",
-    success: "You're on the list. We'll email you when a home is listed.",
+    success: "Demo complete. No alerts or emails will be sent.",
   },
   notFound: {
     title: "Neighborhood not found",
@@ -274,10 +274,10 @@ export const neighborhoodDetailPage = {
 export const contactPage = {
   meta: {
     title: "Contact us",
-    description: "Send Haven a message and a local agent will get back to you.",
+    description: "Explore the simulated EstatePoint enquiry form.",
   },
   heading: "Get in touch",
-  subtext: "Send us a message and a local agent will get back to you.",
+  subtext: "Use fictional information only. Your demo enquiry stays in this browser.",
   fields: {
     name: "Full name",
     email: "Email",
@@ -302,9 +302,9 @@ export const contactPage = {
     return text.length > 60 ? `${text.slice(0, 57).trimEnd()}…` : text;
   },
   success: {
-    title: "Message sent!",
+    title: "Demo message saved!",
     text: (name: string) =>
-      `Thanks, ${name}. A local agent will get back to you soon.`,
+      `Thanks, ${name}. Your simulated message was saved locally. No agent will contact you.`,
     again: "Send another message",
   },
 };
@@ -313,11 +313,11 @@ export const agentsPage = {
   meta: {
     title: "Our agents",
     description:
-      "Meet Haven's local real estate agents in Tampa, St. Petersburg, Clearwater, Sarasota, and Naples.",
+      "Meet EstatePoint's local real estate agents in Tampa, St. Petersburg, Clearwater, Sarasota, and Naples.",
   },
   heading: "Local experts who know every coastline",
   subtext:
-    "Each Haven agent lives and works in the areas they serve. Find the right expert for your move.",
+    "Each EstatePoint agent lives and works in the areas they serve. Find the right expert for your move.",
   filters: {
     label: "Filter agents",
     focusLegend: "Help with",
@@ -359,7 +359,7 @@ export const agentDetailPage = {
   breadcrumbRoot: "Agents",
   stats: {
     label: "At a glance",
-    years: "Years with Haven",
+    years: "Years with EstatePoint",
     rating: (count: number) => `Rating from ${count} reviews`,
   },
   call: "Call",
@@ -401,7 +401,7 @@ export const agentDetailPage = {
       phone: "Enter a valid phone number",
       message: "Enter a message",
     },
-    success: (name: string) => `Thanks! ${name} will reach out soon.`,
+    success: (name: string) => `Demo enquiry for ${name} saved locally. No message was sent.`,
   },
   notFound: {
     title: "Agent not found",

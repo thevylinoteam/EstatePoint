@@ -14,28 +14,28 @@ const siteUrl = (import.meta.env.VITE_SITE_URL || DEFAULT_SITE_URL).replace(
 
 // Brand and navigation shared by the navbar and footer.
 export const site = {
-  name: "Haven",
+  name: "EstatePoint",
   url: siteUrl,
   tagline: "Find the home that fits the way you live.",
   description:
-    "Haven helps you buy, sell, and rent beach homes, condos, and family houses across Florida's Gulf Coast.",
-  homeLabel: "Haven home",
+    "EstatePoint helps you buy, sell, and rent beach homes, condos, and family houses across Florida's Gulf Coast.",
+  homeLabel: "EstatePoint home",
   // Search engines and social cards.
   seo: {
-    homeTitle: "Haven | Homes for sale and rent on Florida's Gulf Coast",
+    homeTitle: "EstatePoint | Homes for sale and rent on Florida's Gulf Coast",
     locale: "en_US",
     ogImage: "/og-image.png",
-    ogImageAlt: "Haven, homes on Florida's Gulf Coast",
+    ogImageAlt: "EstatePoint, homes on Florida's Gulf Coast",
     logo: "/icon-1024.png",
     themeColor: "#ffffff",
-    email: "hello@haven.example.com",
+    email: "hello@estatepoint.example",
     phone: "+1-727-555-0148",
     region: "FL",
     country: "US",
   },
   announcement: {
     label: "Announcement",
-    text: "New: see tour requests and messages in one place.",
+    text: "Personal open-source showcase by Archana Yadav. Fictional listings and simulated enquiries.",
     link: { label: "Explore the admin dashboard", to: "/admin" },
     dismiss: "Dismiss announcement",
   },
@@ -53,7 +53,7 @@ export const site = {
       { label: "Agents", to: "/agents" },
     ] satisfies NavItem[],
     secondary: [{ label: "Contact", to: "/contact" }] satisfies NavItem[],
-    cta: { label: "Book a call", to: "/contact" } satisfies NavItem,
+    cta: { label: "Try a demo enquiry", to: "/contact" } satisfies NavItem,
   },
 };
 
@@ -63,7 +63,7 @@ export function absoluteUrl(path: string) {
   return `${site.url}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
-// "Homes for sale and rent" → "Homes for sale and rent | Haven"
+// "Homes for sale and rent" → "Homes for sale and rent | EstatePoint"
 export function pageTitle(title?: string) {
   return title ? `${title} | ${site.name}` : site.name;
 }

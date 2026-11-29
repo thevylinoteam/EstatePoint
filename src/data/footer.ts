@@ -8,7 +8,7 @@ export type FooterColumn = { title: string; links: FooterLink[] };
 // describes the placeholder.
 export const cta = {
   heading: "Find a home you'll love coming back to",
-  text: "Tell us what you're looking for, and a local agent will reach out.",
+  text: "Explore a simulated tour request using fictional information only. No real agent will contact you.",
   button: { label: "Schedule a tour", href: "/contact?type=tour" },
   image: "/images/hero-desktop.jpg",
   imageAlt: "Bright living room opening onto a deck with sea views",
@@ -43,23 +43,19 @@ export const footerColumns: FooterColumn[] = [
 ];
 
 export const newsletter = {
-  title: "Get new listings first",
+  title: "Try the newsletter demo",
   label: "Email address",
-  placeholder: "Enter your email",
+  placeholder: "Enter a fictional email address",
   button: "Subscribe",
   error: "Enter a valid email address",
-  success: "You're in! Watch your inbox for new listings.",
+  success: "Demo complete. No email was sent and no subscription was created.",
 };
 
 export const footerBottom = {
-  copyright: "© 2026 Haven. All rights reserved.",
-  contact: "hello@haven.example.com · (727) 555-0148",
+  copyright: "EstatePoint · Personal showcase curated by Archana Yadav",
+  contact: "Educational demo · No real transactions",
   disclaimer:
-    "Haven is a fictional company. All listings are for demonstration only.",
+    "EstatePoint is a fictional, non-commercial demonstration adapted from Haven (MIT). Original copyright and license remain in the source repository. Do not enter real personal data.",
   socialLabel: "Social media",
-  social: [
-    { label: "Instagram", href: "#" },
-    { label: "Facebook", href: "#" },
-    { label: "YouTube", href: "#" },
-  ] satisfies FooterLink[],
+  social: [] as FooterLink[],
 };
