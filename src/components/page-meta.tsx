@@ -22,7 +22,7 @@ function PageMeta({
   image = site.seo.ogImage,
   imageAlt = site.seo.ogImageAlt,
   type = "website",
-  noindex = false,
+  noindex = true,
   jsonLd,
 }: {
   title?: string;

@@ -169,6 +169,8 @@ function Footer() {
         <div className="page-container pt-20 pb-10">
           <BrandLogo className={footerFocus} />
           <p className="mt-3 text-background/60">{site.tagline}</p>
+          <p className="mt-3 text-sm text-background/80">Fictional interactive portfolio demo. No actual property sales or enquiries.</p>
+          <a href="https://vylino.com/" className="mt-3 inline-block underline underline-offset-4">Customise this solution with VYLINO ↗</a>
 
           <div className="mt-14 grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-[1fr_1fr_1fr_1.6fr]">
             {footerColumns.map((column) => (

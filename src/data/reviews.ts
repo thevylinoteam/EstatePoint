@@ -24,7 +24,7 @@ export const reviews: Review[] = [
   {
     id: "shah",
     quote:
-      "We told Haven what mattered, a yard for the kids and a short drive to the beach, and they found it in two weekends. No pressure, just honest advice.",
+      "We told EstatePoint what mattered, a yard for the kids and a short drive to the beach, and they found it in two weekends. No pressure, just honest advice.",
     name: "Jordan and Priya Shah",
     action: "Bought",
     city: "Clearwater",
@@ -60,7 +60,7 @@ export const reviews: Review[] = [
   {
     id: "hayes",
     quote:
-      "We'd looked at flood maps for months and still felt lost. Haven walked us through insurance, elevation, and docks until we were sure.",
+      "We'd looked at flood maps for months and still felt lost. EstatePoint walked us through insurance, elevation, and docks until we were sure.",
     name: "Robert and Linda Hayes",
     action: "Bought",
     city: "Sarasota",
@@ -84,7 +84,7 @@ export const reviews: Review[] = [
 ];
 
 export const reviewStats: ReviewStat[] = [
-  { value: 98, suffix: "%", label: "of clients would recommend Haven" },
+  { value: 98, suffix: "%", label: "of clients would recommend EstatePoint" },
   { value: 21, suffix: " days", label: "average time to find a home" },
   { value: 600, suffix: "+", label: "five-star reviews" },
 ];

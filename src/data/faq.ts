@@ -11,7 +11,7 @@ export const faqCategories: FaqCategory[] = [
     items: [
       {
         id: "start-looking",
-        q: "How do I start looking for a home with Haven?",
+        q: "How do I start looking for a home with EstatePoint?",
         a: "Browse homes on our site, then schedule a tour or talk to an agent. We'll ask about your budget, timing, and must-haves, then send homes that fit.",
       },
       {
@@ -21,7 +21,7 @@ export const faqCategories: FaqCategory[] = [
       },
       {
         id: "buyer-fees",
-        q: "Do I pay Haven to help me buy?",
+        q: "Do I pay EstatePoint to help me buy?",
         a: "In most cases, our fee is agreed on before you start and is often paid at closing. We'll explain all costs upfront.",
       },
       {
@@ -47,7 +47,7 @@ export const faqCategories: FaqCategory[] = [
       },
       {
         id: "how-fast-to-sell",
-        q: "How fast can Haven sell my home?",
+        q: "How fast can EstatePoint sell my home?",
         a: "Our listings sell in about 21 days on average, depending on price, condition, and the market.",
       },
       {
@@ -57,7 +57,7 @@ export const faqCategories: FaqCategory[] = [
       },
       {
         id: "marketing",
-        q: "What does Haven do to market my home?",
+        q: "What does EstatePoint do to market my home?",
         a: "Professional photos and video, online listings, social media, open houses, and outreach to local buyers' agents.",
       },
     ],
@@ -68,7 +68,7 @@ export const faqCategories: FaqCategory[] = [
     items: [
       {
         id: "rental-fees",
-        q: "Are there fees to rent through Haven?",
+        q: "Are there fees to rent through EstatePoint?",
         a: "Touring is always free. Any application or lease fees are shown clearly on each listing before you apply.",
       },
       {
@@ -79,7 +79,7 @@ export const faqCategories: FaqCategory[] = [
       {
         id: "rental-scams",
         q: "How do I avoid rental scams?",
-        a: "Every Haven rental is checked by an agent in person. Never pay a deposit before touring and signing a lease.",
+        a: "Every EstatePoint rental is checked by an agent in person. Never pay a deposit before touring and signing a lease.",
       },
       {
         id: "pets",
@@ -116,7 +116,7 @@ export const faqCategories: FaqCategory[] = [
   },
   {
     id: "about-haven",
-    title: "About Haven",
+    title: "About EstatePoint",
     items: [
       {
         id: "areas-served",
@@ -126,12 +126,12 @@ export const faqCategories: FaqCategory[] = [
       {
         id: "contact-an-agent",
         q: "How do I contact an agent?",
-        a: "Call (727) 555-0148, email hello@haven.example.com, or use the contact form, and an agent will get back to you.",
+        a: "Call (727) 555-0148, email hello@estatepoint.example.com, or use the contact form, and an agent will get back to you.",
       },
       {
         id: "licensed-agents",
         q: "Are your agents licensed?",
-        a: "Yes. Every Haven agent is a licensed Florida real estate agent.",
+        a: "The agents in this showcase are fictional; no real licence or brokerage service is represented.",
       },
     ],
   },
@@ -141,11 +141,11 @@ export const faqPage = {
   meta: {
     title: "FAQ",
     description:
-      "Answers to common questions about buying, selling, and renting a home on Florida's Gulf Coast with Haven.",
+      "Answers to common questions about buying, selling, and renting a home on Florida's Gulf Coast with EstatePoint.",
   },
   heading: "Questions? We've got answers.",
   subtext:
-    "Everything you need to know about buying, selling, and renting with Haven.",
+    "Everything you need to know about buying, selling, and renting with EstatePoint.",
   search: {
     label: "Search questions",
     placeholder: "Search questions",
