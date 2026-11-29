@@ -13,7 +13,7 @@ function clampDescription(text: string) {
 }
 
 // React 19 moves <title>, <meta>, and <link> into <head>. Render one per page.
-// `title` gets " | Haven" added; `fullTitle` is used exactly as written.
+// `title` gets " | EstatePoint" added; `fullTitle` is used exactly as written.
 // The canonical URL is the current path without the query string.
 function PageMeta({
   title,
@@ -22,7 +22,7 @@ function PageMeta({
   image = site.seo.ogImage,
   imageAlt = site.seo.ogImageAlt,
   type = "website",
-  noindex = false,
+  noindex = true,
   jsonLd,
 }: {
   title?: string;
