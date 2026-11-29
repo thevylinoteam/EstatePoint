@@ -2,6 +2,7 @@ import AboutSection from "@/components/home/about-section";
 import ClientReviews from "@/components/home/client-reviews";
 import FeaturedHomes from "@/components/home/featured-homes";
 import Hero from "@/components/home/hero";
+import ShowcaseGuide from "@/components/home/showcase-guide";
 import LatestArticles from "@/components/home/latest-articles";
 import LatestProperties from "@/components/home/latest-properties";
 import PropertyTypes from "@/components/home/property-types";
@@ -18,6 +19,7 @@ function Home() {
         jsonLd={[organizationLd(), websiteLd()]}
       />
       <Hero />
+      <ShowcaseGuide />
       <FeaturedHomes />
       <AboutSection />
       <PropertyTypes />

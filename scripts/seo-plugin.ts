@@ -81,24 +81,19 @@ ${urls}
 `;
 }
 
-export function robotsTxt(siteUrl: string) {
-  return `User-agent: *
-Allow: /
-Disallow: /admin
-
-Sitemap: ${siteUrl}/sitemap.xml
-`;
+export function robotsTxt() {
+  return `User-agent: *\nAllow: /\n`;
 }
 
 export function seoPlugin(siteUrl: string): Plugin {
   const url = siteUrl.replace(/\/+$/, "");
   const files: Record<string, { type: string; body: () => string }> = {
     "/sitemap.xml": { type: "application/xml", body: () => sitemapXml(url) },
-    "/robots.txt": { type: "text/plain", body: () => robotsTxt(url) },
+    "/robots.txt": { type: "text/plain", body: () => robotsTxt() },
   };
 
   return {
-    name: "haven-seo",
+    name: "estatepoint-seo",
     transformIndexHtml: {
       order: "pre",
       handler: (html) => html.replaceAll("%SITE_URL%", url),

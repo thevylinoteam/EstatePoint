@@ -14,29 +14,29 @@ const siteUrl = (import.meta.env.VITE_SITE_URL || DEFAULT_SITE_URL).replace(
 
 // Brand and navigation shared by the navbar and footer.
 export const site = {
-  name: "Haven",
+  name: "EstatePoint",
   url: siteUrl,
   tagline: "Find the home that fits the way you live.",
   description:
-    "Haven helps you buy, sell, and rent beach homes, condos, and family houses across Florida's Gulf Coast.",
-  homeLabel: "Haven home",
+    "EstatePoint helps you buy, sell, and rent beach homes, condos, and family houses across Florida's Gulf Coast.",
+  homeLabel: "EstatePoint home",
   // Search engines and social cards.
   seo: {
-    homeTitle: "Haven | Homes for sale and rent on Florida's Gulf Coast",
+    homeTitle: "EstatePoint | Homes for sale and rent on Florida's Gulf Coast",
     locale: "en_US",
-    ogImage: "/og-image.png",
-    ogImageAlt: "Haven, homes on Florida's Gulf Coast",
-    logo: "/icon-1024.png",
+    ogImage: "/images/hero-desktop.jpg",
+    ogImageAlt: "EstatePoint, homes on Florida's Gulf Coast",
+    logo: "/icon.svg",
     themeColor: "#ffffff",
-    email: "hello@haven.example.com",
+    email: "hello@estatepoint.example.com",
     phone: "+1-727-555-0148",
     region: "FL",
     country: "US",
   },
   announcement: {
     label: "Announcement",
-    text: "New: see tour requests and messages in one place.",
-    link: { label: "Explore the admin dashboard", to: "/admin" },
+    text: "Fictional property showcase · No real transactions.",
+    link: { label: "Explore the agency CRM", to: "/admin" },
     dismiss: "Dismiss announcement",
   },
   skipLink: "Skip to content",
@@ -53,17 +53,17 @@ export const site = {
       { label: "Agents", to: "/agents" },
     ] satisfies NavItem[],
     secondary: [{ label: "Contact", to: "/contact" }] satisfies NavItem[],
-    cta: { label: "Book a call", to: "/contact" } satisfies NavItem,
+    cta: { label: "Try the CRM", to: "/admin" } satisfies NavItem,
   },
 };
 
-// "/properties" → "https://haven.example.com/properties"
+// "/properties" → "https://estatepoint.example.com/properties"
 export function absoluteUrl(path: string) {
   if (/^https?:\/\//.test(path)) return path;
   return `${site.url}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
-// "Homes for sale and rent" → "Homes for sale and rent | Haven"
+// "Homes for sale and rent" → "Homes for sale and rent | EstatePoint"
 export function pageTitle(title?: string) {
   return title ? `${title} | ${site.name}` : site.name;
 }

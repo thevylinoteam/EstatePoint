@@ -8,7 +8,7 @@ export type FooterColumn = { title: string; links: FooterLink[] };
 // describes the placeholder.
 export const cta = {
   heading: "Find a home you'll love coming back to",
-  text: "Tell us what you're looking for, and a local agent will reach out.",
+  text: "Explore a sample property enquiry. No actual agent will contact you.",
   button: { label: "Schedule a tour", href: "/contact?type=tour" },
   image: "/images/hero-desktop.jpg",
   imageAlt: "Bright living room opening onto a deck with sea views",
@@ -45,17 +45,17 @@ export const footerColumns: FooterColumn[] = [
 export const newsletter = {
   title: "Get new listings first",
   label: "Email address",
-  placeholder: "Enter your email",
-  button: "Subscribe",
+  placeholder: "demo@example.com",
+  button: "Try subscription",
   error: "Enter a valid email address",
-  success: "You're in! Watch your inbox for new listings.",
+  success: "Demo subscription recorded for this visit. No email has been sent.",
 };
 
 export const footerBottom = {
-  copyright: "© 2026 Haven. All rights reserved.",
-  contact: "hello@haven.example.com · (727) 555-0148",
+  copyright: "© 2026 EstatePoint. All rights reserved.",
+  contact: "hello@estatepoint.example.com · (727) 555-0148",
   disclaimer:
-    "Haven is a fictional company. All listings are for demonstration only.",
+    "EstatePoint is a fictional company. All listings are for demonstration only.",
   socialLabel: "Social media",
   social: [
     { label: "Instagram", href: "#" },

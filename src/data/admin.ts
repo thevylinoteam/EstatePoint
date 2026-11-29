@@ -2,15 +2,15 @@
 
 export const adminLoginPage = {
   meta: { title: "Sign in" },
-  heading: "Welcome back",
-  subtext: "Sign in to manage listings, tours, and messages.",
+  heading: "Explore the agency CRM",
+  subtext: "Try a fictional agency workspace with sample listings, tours and messages.",
   email: "Email",
   password: "Password",
   showPassword: "Show password",
   hidePassword: "Hide password",
-  submit: "Continue",
+  submit: "Launch demo dashboard",
   submitting: "Signing in…",
-  note: "Demo details are filled in for you. Just click Continue.",
+  note: "Public demo access only. Changes stay in your browser. Never enter real customer information.",
   errors: {
     email: "Please enter your email",
     password: "Please enter your password",
@@ -26,7 +26,7 @@ export type AdminNavKey =
   "overview" | "properties" | "tours" | "messages" | "agents" | "activity";
 
 export const adminLayout = {
-  brand: "Haven",
+  brand: "EstatePoint",
   brandMeta: "Admin",
   navLabel: "Dashboard",
   nav: [
@@ -71,7 +71,7 @@ export const adminLayout = {
   signOut: "Sign out",
   search: "Search homes, tours, messages…",
   newProperty: "New property",
-  footer: "Demo data · Haven is a fictional company.",
+  footer: "Demo data · EstatePoint is a fictional company.",
   notFound: {
     title: "Page not found",
     text: "This dashboard page doesn't exist.",

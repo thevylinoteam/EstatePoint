@@ -1,8 +1,10 @@
-# Haven
+# EstatePoint — VYLINO real estate showcase
+
+Adapted from [Haven](https://github.com/jknithin36/haven), MIT licence retained. This is a browser-only fictional portfolio demonstration, not a real estate agency or production CRM.
 
 **An open-source real-estate website and admin dashboard template.** It's built with React, TypeScript, Vite, and Tailwind CSS.
 
-Haven is a fictional agency selling and renting homes on Florida's Gulf Coast. The template includes:
+EstatePoint is a fictional agency selling and renting homes on Florida's Gulf Coast. The template includes:
 
 - **A public website:** listings with filters, home detail pages, neighborhoods, agents, guides, FAQ, and contact.
 - **A full admin dashboard:** manage homes, tour requests, messages, agents, and an activity log.
