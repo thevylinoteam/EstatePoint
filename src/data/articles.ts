@@ -74,7 +74,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Your Haven agent can pull the flood zone, past claims, and elevation details for any home we show you, so you can decide with the full picture.",
+        text: "Your EstatePoint agent can pull the flood zone, past claims, and elevation details for any home we show you, so you can decide with the full picture.",
       },
     ],
   },
@@ -171,7 +171,7 @@ export const articles: Article[] = [
       { type: "h2", text: "Protect yourself from scams" },
       {
         type: "p",
-        text: "Never pay a deposit before you've toured the home and signed a lease. Every Haven rental is checked in person by an agent before it's listed.",
+        text: "Never pay a deposit before you've toured the home and signed a lease. Every EstatePoint rental is checked in person by an agent before it's listed.",
       },
     ],
   },

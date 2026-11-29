@@ -1,4 +1,4 @@
-// Sample legal text for a demo website. Haven is a fictional company, and
+// Sample legal text for a demo website. EstatePoint is a fictional company, and
 // this is not real legal advice.
 
 export type LegalBlock = string | { list: string[] };
@@ -15,7 +15,7 @@ export type LegalDocument = {
 
 export const legalPage = {
   updated: (date: string) => `Last updated: ${date}`,
-  notice: "Sample text for a demo website. Haven is a fictional company.",
+  notice: "Sample text for a demo website. EstatePoint is a fictional company.",
   contents: "Contents",
   backToTop: "Back to top",
 };
@@ -24,7 +24,7 @@ export const privacy: LegalDocument = {
   title: "Privacy policy",
   metaTitle: "Privacy policy",
   description:
-    "How Haven collects, uses, and protects your information. Sample text for a demo website.",
+    "How EstatePoint collects, uses, and protects your information. Sample text for a demo website.",
   updated: "October 1, 2026",
   sections: [
     {
@@ -54,7 +54,7 @@ export const privacy: LegalDocument = {
       id: "sharing",
       title: "Sharing",
       body: [
-        "We share your information only with your Haven agent and with service providers who help us run the site. They may use it only to provide that service.",
+        "We share your information only with your EstatePoint agent and with service providers who help us run the site. They may use it only to provide that service.",
         "We never sell your information.",
       ],
     },
@@ -95,7 +95,7 @@ export const privacy: LegalDocument = {
     {
       id: "contact",
       title: "Contact",
-      body: ["Questions about this policy? Email privacy@haven.example.com."],
+      body: ["Questions about this policy? Email privacy@estatepoint.example.com."],
     },
   ],
 };
@@ -104,7 +104,7 @@ export const terms: LegalDocument = {
   title: "Terms of use",
   metaTitle: "Terms of use",
   description:
-    "The terms for using the Haven website. Sample text for a demo website.",
+    "The terms for using the EstatePoint website. Sample text for a demo website.",
   updated: "October 1, 2026",
   sections: [
     {
@@ -126,7 +126,7 @@ export const terms: LegalDocument = {
       id: "tour-and-contact-requests",
       title: "Tour and contact requests",
       body: [
-        "When you request a tour or send a message, you agree that a Haven agent may contact you about that request using the details you gave us.",
+        "When you request a tour or send a message, you agree that a EstatePoint agent may contact you about that request using the details you gave us.",
         "A request isn't confirmed until an agent confirms it with you.",
       ],
     },
@@ -141,7 +141,7 @@ export const terms: LegalDocument = {
       id: "intellectual-property",
       title: "Intellectual property",
       body: [
-        "The site's text, design, and photos belong to Haven or its partners. Please don't copy them without permission.",
+        "The site's text, design, and photos belong to EstatePoint or its partners. Please don't copy them without permission.",
       ],
     },
     {
@@ -155,7 +155,7 @@ export const terms: LegalDocument = {
       id: "limitation-of-liability",
       title: "Limitation of liability",
       body: [
-        "The site is provided as is. To the extent the law allows, Haven isn't liable for losses that come from using the site or relying on its content.",
+        "The site is provided as is. To the extent the law allows, EstatePoint isn't liable for losses that come from using the site or relying on its content.",
       ],
     },
     {
@@ -168,7 +168,7 @@ export const terms: LegalDocument = {
     {
       id: "contact",
       title: "Contact",
-      body: ["Questions about these terms? Email hello@haven.example.com."],
+      body: ["Questions about these terms? Email hello@estatepoint.example.com."],
     },
   ],
 };

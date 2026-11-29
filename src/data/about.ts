@@ -29,7 +29,7 @@ type AboutContent = {
 // Placeholder photo until /images/about/about-main.webp exists. Alt text
 // describes the placeholder.
 export const about: AboutContent = {
-  label: "About Haven",
+  label: "About EstatePoint",
   heading: "Local experts who make moving simple",
   subtext:
     "We're a small team of agents who live on this coast. We help you buy, sell, or rent without the guesswork.",

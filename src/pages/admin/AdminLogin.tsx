@@ -94,6 +94,7 @@ function AdminLogin() {
 
           <h1 className="mt-10 type-heading">{copy.heading}</h1>
           <p className="mt-2 text-muted-foreground">{copy.subtext}</p>
+          <div className="mt-5 rounded-lg border bg-muted p-4 text-sm"><strong>Demo credentials</strong><p className="mt-1">{DEMO_EMAIL}</p><p>Password: {DEMO_PASSWORD}</p><p className="mt-2 text-muted-foreground">Browser-only sandbox. No live CRM data.</p></div>
 
           <form noValidate onSubmit={handleSubmit} className="mt-8">
             <FieldGroup className="gap-5">
