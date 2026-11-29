@@ -17,6 +17,7 @@ function MarketingLayout() {
       >
         {site.skipLink}
       </a>
+      <div className="bg-foreground px-4 py-2 text-center text-xs text-background" role="note">Educational demonstration curated by Archana Yadav. All listings and people are fictional; use sample details only. Adapted from <a href="https://github.com/jknithin36/haven" className="underline underline-offset-2">Haven (MIT)</a>.</div>
       <AnnouncementBar />
       <Navbar />
       <main id="main" tabIndex={-1} className="flex-1 outline-none">
