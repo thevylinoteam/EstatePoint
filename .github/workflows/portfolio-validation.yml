@@ -1,0 +1,25 @@
+name: Portfolio build validation
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npm run lint
+      - name: Verify demo metadata
+        run: |
+          node -e "const v=require('./vercel.json'); if(!v.headers.some(h=>h.source==='/(.*)'&&h.headers.some(x=>x.key==='X-Robots-Tag'&&x.value.includes('noindex')))) process.exit(1)"
+          test -f dist/index.html
+          grep -q 'noindex' dist/index.html
